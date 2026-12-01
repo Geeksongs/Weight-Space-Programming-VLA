@@ -5,9 +5,9 @@
 
 ## Demo
 
-[![Side-by-side robot rollouts: the edited policy places the bowl on the plate, while the original fails.](assets/demo.gif)](assets/demo.mp4)
+[![Side-by-side robot rollouts: the edited policy places the bowl on the plate, while the original fails.](assets/demo.gif)](assets/demo.mp4?raw=true)
 
-[Watch the full demo (30 seconds)](assets/demo.mp4)
+[Download the full demo (MP4, 30 seconds)](assets/demo.mp4?raw=true)
 
 ## One Number, 42% → 64%
 
