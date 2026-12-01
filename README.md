@@ -3,11 +3,17 @@
 
 ---
 
-## Demo
+<h2 align="center">Demo</h2>
 
-[![Side-by-side robot rollouts: the edited policy places the bowl on the plate, while the original fails.](assets/demo.gif)](assets/demo.mp4?raw=true)
+<p align="center">
+  <a href="assets/demo.mp4?raw=true">
+    <img src="assets/demo.gif" alt="Side-by-side robot rollouts: the edited policy places the bowl on the plate, while the original fails.">
+  </a>
+</p>
 
-[Download the full demo (MP4, 30 seconds)](assets/demo.mp4?raw=true)
+<p align="center">
+  <a href="assets/demo.mp4?raw=true">Download the full demo (MP4, 30 seconds)</a>
+</p>
 
 ## One Number, 42% → 64%
 
