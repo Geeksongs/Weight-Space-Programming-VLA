@@ -3,6 +3,12 @@
 
 ---
 
+## Demo
+
+[![Side-by-side robot rollouts: the edited policy places the bowl on the plate, while the original fails.](assets/demo.gif)](assets/demo.mp4)
+
+[Watch the full demo (30 seconds)](assets/demo.mp4)
+
 ## One Number, 42% → 64%
 
 A robot policy that fails the same way over and over doesn't need retraining. We took the official **SmolVLA**
